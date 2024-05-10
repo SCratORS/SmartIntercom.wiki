@@ -1,7 +1,7 @@
 # Внешний вид трубки
 ![](https://github.com/SCratORS/SmartIntercom/blob/main/images/manuals/01.jpg)
 
-## 1. Разбираем трубку, выкрутив 2 винта снизу.
+## 1. Разбираем трубку, выкрутив 2 винта в ложе трубки.
 ![](https://github.com/SCratORS/SmartIntercom/blob/main/images/manuals/02.jpg)
 ### Нас интересует колодка выбора номера квартиры, а точнее 6 пинов снизу. Это тестовые пины, которые судя по схеме (см. JP1 слева сверху) приходят в нужные участки схемы. А именно "L-", "S", "M1"
 ![](https://github.com/SCratORS/SmartIntercom/blob/main/images/manuals/scale_1200.jpg)
